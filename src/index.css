@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  font-family: Inter, system-ui, sans-serif;
-  color: #e5eef8;
-  background: #06111f;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  color: #5b4334;
+  background: #f8efe4;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -18,4 +18,18 @@ body,
 
 body {
   margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(255, 248, 239, 0.9), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(203, 166, 133, 0.18), transparent 30%),
+    #f8efe4;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: #d79d74;
+  color: #fff8f0;
 }
